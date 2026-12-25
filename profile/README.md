@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SpecRune/logo/main/specrune-lockup-dark.svg">
-    <img src="https://raw.githubusercontent.com/SpecRune/logo/main/specrune-lockup.svg" alt="SpecRune" width="520">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SpecRune/logo/main/SpecRune-E2/SVG/SpecRune-E2-Dark.svg">
+    <img src="https://raw.githubusercontent.com/SpecRune/logo/main/SpecRune-E2/SVG/SpecRune-E2.svg" alt="SpecRune" width="128">
   </picture>
 </p>
 
@@ -19,7 +19,7 @@ AI 写代码很快，但没人管它「该做什么、做到了哪、是不是�
 | --- | --- |
 | [SpecRune](https://github.com/SpecRune/SpecRune) | 主项目：规格驱动工作流引擎、CLI 与宿主插件 |
 | [SpecRune-Lite](https://github.com/SpecRune/SpecRune-Lite) | 轻量版：只保留 Agent Skill，没有 CLI、守护进程和插件 |
-| [logo](https://github.com/SpecRune/logo) | 品牌标识与视觉素材：SVG、预览页、favicon |
+| [logo](https://github.com/SpecRune/logo) | 羽翼 E2 品牌标识与视觉素材：SVG、PNG、ICNS、Icon Composer 源文件与比例说明 |
 
 ## 快速开始
 
