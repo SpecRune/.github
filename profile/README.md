@@ -21,11 +21,4 @@ AI 写代码很快，但没人管它「该做什么、做到了哪、是不是�
 | [SpecRune-Lite](https://github.com/SpecRune/SpecRune-Lite) | 轻量版：只保留 Agent Skill，没有 CLI、守护进程和插件 |
 | [logo](https://github.com/SpecRune/logo) | 羽翼 E2 品牌标识与视觉素材：SVG、PNG、ICNS、Icon Composer 源文件与比例说明 |
 
-## 快速开始
-
-```bash
-npm i -g specrune
-specrune version
-```
-
 更多安装方式、宿主接入与命令说明见 [主仓库 README](https://github.com/SpecRune/SpecRune#readme)。
