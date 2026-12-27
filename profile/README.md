@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SpecRune/logo/main/SpecRune-E2/SVG/SpecRune-E2-Dark.svg">
-    <img src="https://raw.githubusercontent.com/SpecRune/logo/main/SpecRune-E2/SVG/SpecRune-E2.svg" alt="SpecRune" width="128">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SpecRune/logo/refs/heads/main/v2/golden-ratio/SVG/SpecRune-E2.svg">
+    <img src="https://raw.githubusercontent.com/SpecRune/logo/refs/heads/main/v2/golden-ratio/SVG/SpecRune-E2.svg" alt="SpecRune" width="128">
   </picture>
 </p>
 
