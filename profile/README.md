@@ -11,7 +11,7 @@
 
 AI 写代码很快，但没人管它「该做什么、做到了哪、是不是真的做对了」。SpecRune 把这件事变成一条轨道：需求先落成规格，实现对照清单，每轮会话自动注入必要的上下文，注入过程全程可回放。
 
-支持 Pi、OpenCode、Claude Code、Codex、DSH 五种宿主接入；技能与宿主插件提供 global / project 两种安装模式。
+支持 Pi、OpenCode、Codex、DSH 四种宿主接入；技能与宿主插件提供 global / project 两种安装模式。
 
 ## 仓库
 
